@@ -1,4 +1,3 @@
-
 Najprostszym sposobem na instalacji jest menadżer pakietów NuGet
 \
 `Install-Package GUS.lib`
