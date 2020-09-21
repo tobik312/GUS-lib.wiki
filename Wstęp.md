@@ -1,0 +1,1 @@
+tu będzie znajdować się szczegółowa dokumentacja.
