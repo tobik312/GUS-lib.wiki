@@ -1,3 +1,2 @@
-Biblioteka GUS-lib ma na celu usprawnić interakcję projektu z interfejsem API GUS.
+Biblioteka GUS-lib ma na celu usprawnić interakcję projektu z interfejsem API GUS REGON
 \
-W tym celu przygotowano również stosowną dokumentację ułatwiającą pracę z biblioteką.
